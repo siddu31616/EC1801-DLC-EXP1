@@ -110,8 +110,10 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
-<img width="1777" height="936" alt="Waveform" src="https://github.com/user-attachments/assets/95c988ef-7cb4-4ef1-8935-74f5ea0eb955" />
-<img width="877" height="282" alt="Output" src="https://github.com/user-attachments/assets/ee3749d9-5ae5-4e48-9920-03573d88ea49" />
+<img width="1777" height="902" alt="Waveform" src="https://github.com/user-attachments/assets/db7fb45c-f152-4df6-a73d-def6e8f1f357" />
+<img width="877" height="282" alt="Output" src="https://github.com/user-attachments/assets/be9da33c-1657-4e0a-9076-13b076402729" />
+
+
 
 
 
